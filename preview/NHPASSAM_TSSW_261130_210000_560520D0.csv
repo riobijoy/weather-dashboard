@@ -1,0 +1,4 @@
+StationID,DateTime,MobileNumber,Battery,WaterLevel,HourlyRain,DailyRainfall,Spare,Spare
+&560520D0,30/11/26 20:00,7428460193,12.3,59.898,--,--,--,--
+&560520D0,30/11/26 21:00,7428460193,12.3,59.897,--,--,--,--
+
