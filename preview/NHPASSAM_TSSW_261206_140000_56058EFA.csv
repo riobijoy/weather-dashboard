@@ -1,0 +1,4 @@
+StationID,DateTime,MobileNumber,Battery,WaterLevel,HourlyRain,DailyRainfall,Spare,Spare
+&56058EFA,06/12/26 13:00,9179008089,11.3,92.695,--,--,--,--
+&56058EFA,06/12/26 14:00,9179008089,11.1,92.697,--,--,--,--
+
