@@ -1,0 +1,4 @@
+&Station ID, Date and Time, MobileNumber,Battery,WaterLevel,HourlyRain,Dailyrain, AT,SnowDepth,Evaporation,WS,WD,At.pressure,RH,Sun Radiation
+5603BBAE,20/12/26 23:00,7428460351,11.0,--,0.00,0.00,0.00,--,2.90,1.60,033,600.20,000,65.5
+5603BBAE,20/12/26 23:15,7428460351,11.0,--,0.00,0.00,0.00,--,5.20,1.20,035,600.30,000,60.6
+
