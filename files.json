@@ -1,6 +1,55 @@
 [
     {
         "folder": "FREMAANHP02",
+        "file": "TSSW_261223_000000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "23/12/26 00:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261223_000000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_230000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 23:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_230000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_220000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 22:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_220000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_210000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 21:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_210000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_200000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 20:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_200000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_190000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 19:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_190000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
+        "file": "TSSW_261222_180000_56061C96.csv",
+        "station_id": "56061C96",
+        "date": "22/12/26 18:00",
+        "preview_file": "preview/FREMAANHP02_TSSW_261222_180000_56061C96.csv"
+    },
+    {
+        "folder": "FREMAANHP02",
         "file": "TSSW_261222_170000_56061C96.csv",
         "station_id": "56061C96",
         "date": "22/12/26 17:00",
@@ -301,55 +350,6 @@
         "preview_file": "preview/FREMAANHP02_TSSW_261220_230000_56061C96.csv"
     },
     {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_220000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 22:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_220000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_210000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 21:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_210000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_200000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 20:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_200000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_190000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 19:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_190000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_180000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 18:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_180000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_170000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 17:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_170000_56061C96.csv"
-    },
-    {
-        "folder": "FREMAANHP02",
-        "file": "TSSW_261220_160000_56061C96.csv",
-        "station_id": "56061C96",
-        "date": "20/12/26 16:00",
-        "preview_file": "preview/FREMAANHP02_TSSW_261220_160000_56061C96.csv"
-    },
-    {
         "folder": "NHPASSAM",
         "file": "TSSW_300127_190000_56038E34.csv",
         "station_id": "56038E34",
@@ -435,10 +435,129 @@
     },
     {
         "folder": "NHPASSAM",
+        "file": "TSSW_261223_100000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_100000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_090000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_090000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_080000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_080000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_070000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_070000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_060000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_060000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_051700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_051700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_050200_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_050200_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_050000_56048C00.csv",
+        "station_id": "56048C00",
+        "date": "23/12/26 05:00",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_050000_56048C00.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_044700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_044700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_041700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_041700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_041600_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_041600_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_040200_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_040200_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_040000_56048C00.csv",
+        "station_id": "56048C00",
+        "date": "23/12/26 04:00",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_040000_56048C00.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_040000_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_040000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_034700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_034700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_034600_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_034600_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
         "file": "TSSW_261223_033100_5603BBAE.csv",
         "station_id": "Station ID",
         "date": "Date and Time",
         "preview_file": "preview/NHPASSAM_TSSW_261223_033100_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_031700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_031700_5603BBAE.csv"
     },
     {
         "folder": "NHPASSAM",
@@ -449,10 +568,31 @@
     },
     {
         "folder": "NHPASSAM",
+        "file": "TSSW_261223_030200_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_030200_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_030000_56048C00.csv",
+        "station_id": "56048C00",
+        "date": "23/12/26 03:00",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_030000_56048C00.csv"
+    },
+    {
+        "folder": "NHPASSAM",
         "file": "TSSW_261223_030000_5603BBAE.csv",
         "station_id": "Station ID",
         "date": "Date and Time",
         "preview_file": "preview/NHPASSAM_TSSW_261223_030000_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_024700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_024700_5603BBAE.csv"
     },
     {
         "folder": "NHPASSAM",
@@ -470,10 +610,31 @@
     },
     {
         "folder": "NHPASSAM",
+        "file": "TSSW_261223_021700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_021700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
         "file": "TSSW_261223_021600_5603BBAE.csv",
         "station_id": "Station ID",
         "date": "Date and Time",
         "preview_file": "preview/NHPASSAM_TSSW_261223_021600_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_020200_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_020200_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_020000_56048C00.csv",
+        "station_id": "56048C00",
+        "date": "23/12/26 02:00",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_020000_56048C00.csv"
     },
     {
         "folder": "NHPASSAM",
@@ -484,10 +645,38 @@
     },
     {
         "folder": "NHPASSAM",
+        "file": "TSSW_261223_014700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_014700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_011700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_011700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
         "file": "TSSW_261223_011600_5603BBAE.csv",
         "station_id": "Station ID",
         "date": "Date and Time",
         "preview_file": "preview/NHPASSAM_TSSW_261223_011600_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_010200_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_010200_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
+        "file": "TSSW_261223_010000_56048C00.csv",
+        "station_id": "56048C00",
+        "date": "23/12/26 01:00",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_010000_56048C00.csv"
     },
     {
         "folder": "NHPASSAM",
@@ -498,205 +687,16 @@
     },
     {
         "folder": "NHPASSAM",
+        "file": "TSSW_261223_004700_5603BBAE.csv",
+        "station_id": "Station ID",
+        "date": "Date and Time",
+        "preview_file": "preview/NHPASSAM_TSSW_261223_004700_5603BBAE.csv"
+    },
+    {
+        "folder": "NHPASSAM",
         "file": "TSSW_261223_004600_5603BBAE.csv",
         "station_id": "Station ID",
         "date": "Date and Time",
         "preview_file": "preview/NHPASSAM_TSSW_261223_004600_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261223_000000_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261223_000000_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_233100_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_233100_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_220000_56048C00.csv",
-        "station_id": "56048C00",
-        "date": "22/12/26 22:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_220000_56048C00.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_220000_560417B0.csv",
-        "station_id": "560417B0",
-        "date": "22/12/26 22:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_220000_560417B0.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_213100_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_213100_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_210000_56048C00.csv",
-        "station_id": "56048C00",
-        "date": "22/12/26 21:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_210000_56048C00.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_201700_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_201700_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_200200_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_200200_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_200000_56048C00.csv",
-        "station_id": "56048C00",
-        "date": "22/12/26 20:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_200000_56048C00.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_190200_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_190200_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_190000_56048C00.csv",
-        "station_id": "56048C00",
-        "date": "22/12/26 19:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_190000_56048C00.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_181700_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_181700_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_180000_56048C00.csv",
-        "station_id": "56048C00",
-        "date": "22/12/26 18:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_180000_56048C00.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_173100_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_173100_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_173000_5606AF18.csv",
-        "station_id": "5606AF18",
-        "date": "22/12/26 17:30",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_173000_5606AF18.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_173000_5605A816.csv",
-        "station_id": "5605A816",
-        "date": "22/12/26 17:30",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_173000_5605A816.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_171700_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_171700_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_171500_5606AF18.csv",
-        "station_id": "5606AF18",
-        "date": "22/12/26 17:15",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_171500_5606AF18.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_171500_5605A816.csv",
-        "station_id": "5605A816",
-        "date": "22/12/26 17:15",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_171500_5605A816.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170200_5603BBAE.csv",
-        "station_id": "Station ID",
-        "date": "Date and Time",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170200_5603BBAE.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170100_56036DC6.csv",
-        "station_id": "56036DC6",
-        "date": "16/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170100_56036DC6.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_5606AF18.csv",
-        "station_id": "5606AF18",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_5606AF18.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_5606A1CA.csv",
-        "station_id": "5606A1CA",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_5606A1CA.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_56068726.csv",
-        "station_id": "56068726",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_56068726.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_56067970.csv",
-        "station_id": "56067970",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_56067970.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_56066A06.csv",
-        "station_id": "56066A06",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_56066A06.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_560664D4.csv",
-        "station_id": "560664D4",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_560664D4.csv"
-    },
-    {
-        "folder": "NHPASSAM",
-        "file": "TSSW_261222_170000_56064CEA.csv",
-        "station_id": "56064CEA",
-        "date": "22/12/26 17:00",
-        "preview_file": "preview/NHPASSAM_TSSW_261222_170000_56064CEA.csv"
     }
 ]
